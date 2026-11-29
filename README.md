@@ -55,7 +55,7 @@ venue: {
 
 1. ارفع المشروع إلى مستودع GitHub.
 2. Settings → Pages → Source: الفرع `main` (أو `gh-pages`) ومجلد الجذر `/`.
-3. بيانات المشاركة مضبوطة على `https://mega-org.github.io/katb-ketab-invite/` في `index.html` و`share.url` داخل `config.js`.
+3. بيانات المشاركة مضبوطة على `https://mega-org.github.io/Weeding-Invite/` في `index.html` و`share.url` داخل `config.js`.
 
 صورة معاينة واتساب والمنصات هي [`assets/img/og.jpg`](assets/img/og.jpg) (JPEG بمقاس 1200×630 حتى تظهر في واتساب). الكارد الكامل في [`assets/img/invite-card.jpg`](assets/img/invite-card.jpg). تستخدم وسوم Open Graph وTwitter رابطاً مطلقاً، مع المقاس والنوع والنص البديل، ويحتوي الموقع كذلك على بيانات Event منظمة لمحركات البحث. عند تغيير رابط النشر يجب تحديث الرابط في `index.html` و`config.js`.
 

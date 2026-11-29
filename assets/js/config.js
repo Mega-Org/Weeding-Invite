@@ -38,7 +38,7 @@ window.INVITE_CONFIG = Object.freeze({
   share: {
     title: 'زفاف مجدي وهاجر | ٣ ديسمبر ٢٠٢٦ — ٦ مساءً',
     text: 'بكل الحب ندعوكم لمشاركتنا فرحة زفاف مجدي وهاجر — الخميس ٣ ديسمبر ٢٠٢٦، الساعة ٦ مساءً بتوقيت المنصورة، قاعة الرحاب — طلخا، تحت كوبري السكة الحديد.',
-    url: 'https://mega-org.github.io/katb-ketab-invite/',
+    url: 'https://mega-org.github.io/Weeding-Invite/',
   },
 
   audio: {
