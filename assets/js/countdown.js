@@ -16,8 +16,10 @@
     seconds: root.querySelector('[data-unit="seconds"]'),
   };
 
+  const arabicDigits = value => String(value).replace(/[0-9]/g, digit => '٠١٢٣٤٥٦٧٨٩'[Number(digit)]);
+
   function pad(n) {
-    return String(Math.max(0, n)).padStart(2, '0');
+    return arabicDigits(String(Math.max(0, n)).padStart(2, '0'));
   }
 
   function tick() {
@@ -36,7 +38,7 @@
     const minutes = Math.floor((totalSec % 3600) / 60);
     const seconds = totalSec % 60;
 
-    if (nodes.days) nodes.days.textContent = String(days);
+    if (nodes.days) nodes.days.textContent = arabicDigits(days);
     if (nodes.hours) nodes.hours.textContent = pad(hours);
     if (nodes.minutes) nodes.minutes.textContent = pad(minutes);
     if (nodes.seconds) nodes.seconds.textContent = pad(seconds);

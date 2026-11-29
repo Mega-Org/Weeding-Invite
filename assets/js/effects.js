@@ -48,10 +48,10 @@
     if (!ctx) return;
 
     const COLORS = [
-      'rgba(176, 138, 90, 0.55)', // gold
-      'rgba(217, 196, 169, 0.65)', // sand
-      'rgba(245, 237, 227, 0.5)', // cream
-      'rgba(90, 62, 48, 0.22)', // cocoa soft
+      'rgba(148, 107, 83, 0.55)', // gold
+      'rgba(227, 205, 208, 0.65)', // sand
+      'rgba(248, 240, 239, 0.5)', // cream
+      'rgba(98, 62, 71, 0.22)', // cocoa soft
     ];
 
     /** @type {{ x: number, y: number, size: number, rot: number, spin: number, vx: number, vy: number, sway: number, swaySpeed: number, color: string, wobble: number }[]} */

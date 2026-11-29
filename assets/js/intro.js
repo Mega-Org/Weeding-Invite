@@ -6,9 +6,37 @@
   const startButton = document.getElementById('intro-start');
   const skip = document.getElementById('intro-skip');
   const status = document.getElementById('intro-status');
+  const enter = document.getElementById('intro-enter');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let state = 'idle';
   let watchdog;
+  let readingTimer;
+  let readingStarted;
+  let readingRemaining = 5200;
+  function scheduleReading() {
+    if (document.hidden || state !== 'reading') return;
+    readingStarted = performance.now();
+    readingTimer = setTimeout(openInvite, readingRemaining);
+  }
+  function showLetter() {
+    if (state !== 'playing') return;
+    state = 'reading';
+    clearTimeout(watchdog);
+    removeTriggers();
+    root.classList.add('is-reading');
+    enter.hidden = false;
+    status.textContent = 'مجدي وهاجر. معًا نبدأ الحكاية، وبحضوركم تكتمل الفرحة. ستفتح الدعوة تلقائيًا.';
+    enter.focus({ preventScroll: true });
+    scheduleReading();
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (state !== 'reading') return;
+    if (document.hidden) {
+      clearTimeout(readingTimer);
+      if (readingStarted != null) readingRemaining = Math.max(0, readingRemaining - (performance.now() - readingStarted));
+      readingStarted = null;
+    } else scheduleReading();
+  });
   const events = ['pointerdown', 'wheel', 'keydown', 'click'];
 
   function removeTriggers() {
@@ -18,6 +46,7 @@
     if (state === 'opening' || state === 'opened') return;
     state = 'opening';
     clearTimeout(watchdog);
+    clearTimeout(readingTimer);
     removeTriggers();
     video.pause();
     invite.hidden = false;
@@ -33,7 +62,7 @@
     }, reduce ? 0 : 1100);
   }
   function recover() {
-    if (state === 'opening' || state === 'opened') return;
+    if (state === 'opening' || state === 'opened' || state === 'reading') return;
     clearTimeout(watchdog);
     state = 'error';
     window.dispatchEvent(new Event('invite:intro-failed'));
@@ -61,7 +90,8 @@
   }
   events.forEach(event => document.addEventListener(event, interact, event === 'wheel' ? { passive: true } : false));
   skip.addEventListener('click', openInvite);
-  video.addEventListener('ended', openInvite);
+  enter.addEventListener('click', openInvite);
+  video.addEventListener('ended', showLetter);
   video.addEventListener('error', recover);
   video.querySelector('source').addEventListener('error', recover);
   video.addEventListener('timeupdate', () => {
@@ -74,7 +104,9 @@
   root.addEventListener('keydown', event => {
     if (event.key !== 'Tab') return;
     event.preventDefault();
-    (document.activeElement === skip ? startButton : skip).focus();
+    if (state === 'reading') enter.focus();
+    else if (state === 'playing') skip.focus();
+    else (document.activeElement === skip ? startButton : skip).focus();
   });
   startButton.focus({ preventScroll: true });
 })();

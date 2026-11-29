@@ -2,17 +2,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;450;500;600&display=swap');
 
 :root {
-  --mocha: #424a3d;
-  --cocoa: #646654;
-  --cream: #f5f0e7;
-  --sand: #ddd2bd;
-  --gold: #a08453;
-  --sage: #7c8b6f;
+  --mocha: #623e47;
+  --cocoa: #795c64;
+  --cream: #f8f0ef;
+  --sand: #e3cdd0;
+  --gold: #946b53;
+  --sage: #a47c82;
 
   --text: var(--mocha);
   --text-muted: var(--cocoa);
   --bg: var(--cream);
-  --surface: #faf7f0;
+  --surface: #fff9f6;
   --border: color-mix(in srgb, var(--sand) 70%, var(--mocha));
   --shadow: color-mix(in srgb, var(--mocha) 18%, transparent);
 

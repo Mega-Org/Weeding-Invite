@@ -32,7 +32,7 @@
 
   const icon = L.divIcon({
     className: '',
-    html: `<span style="display:block;width:18px;height:18px;border-radius:50% 50% 50% 0;background:#3E2B23;transform:rotate(-45deg);border:2px solid #F5EDE3"></span>`,
+    html: `<span style="display:block;width:18px;height:18px;border-radius:50% 50% 50% 0;background:var(--mocha);transform:rotate(-45deg);border:2px solid var(--cream)"></span>`,
     iconSize: [18, 18],
     iconAnchor: [9, 18],
   });

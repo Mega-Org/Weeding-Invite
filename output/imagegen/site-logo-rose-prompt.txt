@@ -1,0 +1,8 @@
+Tool: built-in image_gen (transparent edit)
+Source: assets/img/site-logo.png
+Output: assets/img/site-logo-rose.png
+
+Use case: precise-object-edit / logo-brand.
+Edit target: attached existing wedding emblem for Magdy and Hajar. Redesign and polish this same emblem for a small website navigation logo, transparent background.
+Keep its identity: delicate circular botanical wreath, small upper M&H monogram, a USB flash drive and medical syringe with a subtle heart/ECG connection symbolizing software engineer and nurse. Most important change: place BOTH the USB flash drive and syringe as one balanced pair in the exact visual CENTER of the circular wreath, not in the upper half; remove the large empty lower half. Their combined midpoint must coincide with the circle center. Make the recognizable flash drive on the left and syringe on the right elegant, clean, equal visual weight, with clear silhouettes and tasteful diagonal inward arrangement. Reduce tiny clutter so the two objects remain readable at 54–74px logo display size. The wreath should frame rather than overwhelm the central pair; small understated monogram at the top.
+Color palette strictly matches dusty rose and pearl wedding theme: deep dusty rose #623e47, muted rose #a47c82, pearl #fff9f6, restrained rose-gold #946b53 accents. No blue brand symbols, no yellow bronze dominance. Soft polished embossed illustration, premium romantic stationery aesthetic, restrained dimensional shading, crisp edges. No new words, no watermark, no rectangular background or white disk. Real transparent alpha background including inside the wreath. Square composition, emblem occupies 90% of canvas, comfortably centered with even margins.
