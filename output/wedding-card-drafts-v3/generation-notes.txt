@@ -1,0 +1,21 @@
+Built-in OpenAI ImageGen. Corrected likeness drafts; portrait 1024x1536, landscape resized to 1200x630 with sips. No site changes.
+
+Portrait prompt:
+Create a corrected PORTRAIT Arabic wedding invitation 2:3. Image 1 ORIGINAL PHOTO is the absolute identity ground truth, specifically the two adults in the BOTTOM HALF below the gazebo. Image 2 is layout reference ONLY. User rejected generic animated faces: likeness is the most important requirement. Closely study and reproduce the original adults' actual facial geometry: man's natural small smiling eyes, actual nose profile, broad smiling mouth, actual jaw and cheek proportions, short close-cropped black hair (NOT tall swoopy quiff); woman's actual almond eyes, natural size, fuller rounded cheeks, actual nose and warm toothy smile, taupe hijab framing same face shape. Do NOT beautify, rejuvenate, enlarge eyes or shrink noses. Keep them identifiable as these exact two people, with actual head-to-body proportions. Make drawing explicitly cartoon through tasteful precise ink contours, simplified flat colors and gentle cel shading ONLY; think custom commissioned accurate cartoon portrait, not generic animated movie characters. Retain original cream polo and chocolate lace modest long sleeve dress with simplified lace motifs and taupe hijab, looking affectionately at each other. Upper half text, bottom half waist-up couple. Use layout and typography of image 2, cream olive gold colors and understated leaves. EXACT Arabic text, correct and readable:
+حفل الزفاف
+مجدي وهاجر
+الخميس ٣ ديسمبر ٢٠٢٦
+الساعة ٦ مساءً بتوقيت المنصورة
+قاعة الرحاب — طلخا
+تحت كوبري السكة الحديد
+No gazebo, watermark, additional text. Strong likeness with graphic cartoon treatment, no generic Disney face, no giant eyes, no pointy chin, no redesigned hairstyle.
+
+Landscape prompt:
+Make landscape 40:21 wedding sharing card matching image 1 corrected portrait illustration exactly. Image 2 original photo is identity ground truth, couple at bottom. Preserve actual face geometry, smiles, natural small eyes, nose profiles, rounded cheeks, short cropped black hair, taupe hijab; NO generic animation faces, enlarged eyes, quiff or pointed chins. Same accurate custom cartoon portrait style as image 1: clear ink outlines, simplified cel shaded clothes and colors, recognizable real faces. Custom landscape layout: couple large waist-up on LEFT 43%, all typography on RIGHT 54% with safe margins. Cream olive muted gold botanical style of image 1. Exact readable Arabic text:
+حفل الزفاف
+مجدي وهاجر
+الخميس ٣ ديسمبر ٢٠٢٦
+الساعة ٦ مساءً بتوقيت المنصورة
+قاعة الرحاب — طلخا
+تحت كوبري السكة الحديد
+Names largest, retain Ruqaa-inspired typography. No gazebo, watermark, extra text. Output wide card intended 1200x630. Likeness more important than cartoon exaggeration; cartoon quality comes from outline and simplified colors, never redesign faces.

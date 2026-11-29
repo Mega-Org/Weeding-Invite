@@ -59,7 +59,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'kitab-magdy-hagar.ics';
+    a.download = 'wedding-magdy-hagar.ics';
     a.click();
     URL.revokeObjectURL(url);
   }

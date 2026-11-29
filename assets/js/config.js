@@ -12,20 +12,20 @@ window.INVITE_CONFIG = Object.freeze({
     title: 'كلية التمريض',
   },
   monogram: 'م & هـ',
-  eventLabel: 'كتب كتاب',
+  eventLabel: 'حفل زفاف',
 
-  /** Ceremony datetime in Africa/Cairo (ISO with offset UTC+3 for this date) */
-  datetime: '2026-10-16T16:00:00+03:00',
+  /** Ceremony datetime in Africa/Cairo (ISO with offset UTC+2 for this date; Mansoura local time) */
+  datetime: '2026-12-03T18:00:00+02:00',
   timezone: 'Africa/Cairo',
-  dateDisplay: 'الجمعة ١٦ أكتوبر ٢٠٢٦',
-  timeDisplay: 'بعد صلاة العصر — ٤:٠٠ عصراً',
+  dateDisplay: 'الخميس ٣ ديسمبر ٢٠٢٦',
+  timeDisplay: 'الساعة ٦ مساءً بتوقيت المنصورة',
 
   venue: {
-    name: 'مسجد نصار',
-    address: 'ميت مزاح، مركز المنصورة، الدقهلية',
-    /** Wikimapia pin — adjust if the marker looks off */
-    lat: 31.07444,
-    lng: 31.43139,
+    name: 'قاعة الرحاب',
+    address: 'طلخا، تحت كوبري السكة الحديد',
+    /** Google Maps address point: 392P+CXC, Kamel Abu Leila, Talkha, Dakahlia 7625401; venue entrance not independently verified. */
+    lat: 31.0510625,
+    lng: 31.3873906,
   },
 
   verses: {
@@ -36,8 +36,8 @@ window.INVITE_CONFIG = Object.freeze({
   },
 
   share: {
-    title: 'مجدي وهاجر | دعوة عقد قران',
-    text: 'بكل الحب ندعوكم لمشاركتنا فرحة عقد قران مجدي وهاجر — الجمعة ١٦ أكتوبر ٢٠٢٦، مسجد نصار، ميت مزاح.',
+    title: 'زفاف مجدي وهاجر | ٣ ديسمبر ٢٠٢٦ — ٦ مساءً',
+    text: 'بكل الحب ندعوكم لمشاركتنا فرحة زفاف مجدي وهاجر — الخميس ٣ ديسمبر ٢٠٢٦، الساعة ٦ مساءً بتوقيت المنصورة، قاعة الرحاب — طلخا، تحت كوبري السكة الحديد.',
     url: 'https://mega-org.github.io/katb-ketab-invite/',
   },
 
@@ -57,9 +57,9 @@ window.INVITE_CONFIG = Object.freeze({
   },
 
   calendar: {
-    title: 'كتب كتاب مجدي وهاجر',
+    title: 'حفل زفاف مجدي وهاجر',
     description:
-      'كتب كتاب مجدي وهاجر — مسجد نصار، ميت مزاح، مركز المنصورة.',
+      'حفل زفاف مجدي وهاجر — الخميس ٣ ديسمبر ٢٠٢٦، الساعة ٦ مساءً بتوقيت المنصورة، قاعة الرحاب — طلخا، تحت كوبري السكة الحديد.',
     durationMinutes: 120,
   },
 });

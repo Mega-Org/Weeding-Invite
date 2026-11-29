@@ -1,0 +1,21 @@
+Tool: built-in OpenAI ImageGen. Draft v4: blurred couple, smaller lighter type, increased whitespace. Portrait native 1024x1536. Landscape resized with sips to 1200x630. Site unchanged.
+
+Portrait prompt:
+Edit this portrait wedding invitation into a quieter, airy modern design. Keep portrait 2:3, same cream #f5f0e7 olive #424a3d muted gold palette and exact wedding information. USER REQUEST: couple illustration should be obscured by a noticeable soft BLUR so facial details are not clearly visible. Apply substantial Gaussian-like defocus to the ENTIRE couple illustration, especially faces; retain only soft recognizable silhouettes, cream shirt and taupe hijab/chocolate dress color shapes. Facial eyes, nose, mouth details should be indistinct, not sharp; tasteful dreamy misty blur, no black censor bar, no pixelation. Couple at bottom, smaller than reference, fading softly into cream backdrop, not high contrast. Typography MUST remain perfectly sharp. Redesign typography: replace heavy oversized Ruqaa with refined modern Arabic Naskh / clean contemporary Arabic sans similar to light IBM Plex Sans Arabic, medium weight names, regular weight body, graceful not bold. Reduce name size by about 40%, other type by 25%, increase generous outer margins and whitespace between groups. Upper 12% mostly empty. Small حفل الزفاف label then moderately sized مجدي وهاجر. Centered calm hierarchy. Reduce botanical decoration by 70% to a few delicate sparse olive sprigs at corners, remove dense enclosing foliage and long divider lines. Plenty of empty cream paper, luxury minimalism. Exact readable Arabic text:
+حفل الزفاف
+مجدي وهاجر
+الخميس ٣ ديسمبر ٢٠٢٦
+الساعة ٦ مساءً بتوقيت المنصورة
+قاعة الرحاب — طلخا
+تحت كوبري السكة الحديد
+All text sharp and legible, only people are blurred. Flat finished card, no mockup.
+
+Landscape prompt:
+Redesign image 1 landscape wedding invitation to match the calm minimalist design of image 2 portrait. Output LANDSCAPE 40:21 target 1200x630, custom wide composition. Cream paper, muted olive text and restrained matte gold secondary text. Left 38%: the same couple but noticeably defocused with strong soft Gaussian-like BLUR, faces and features indistinct, same degree of dreamy blur as image 2, cream shirt, taupe hijab and brown dress visible only as soft silhouettes, fading into cream. Right 52%: sharp Arabic typography. Generous 9% outer margins and whitespace, sparse tiny olive sprig at upper right and lower left, no enclosing foliage or heavy lines. Replace bold calligraphy with lighter contemporary Arabic sans / modern Naskh like image 2. Names medium weight and about 40% smaller than image 1, other text regular and 25% smaller. Balanced roomy gaps between names, date/time and venue/address groups. Exact text:
+حفل الزفاف
+مجدي وهاجر
+الخميس ٣ ديسمبر ٢٠٢٦
+الساعة ٦ مساءً بتوقيت المنصورة
+قاعة الرحاب — طلخا
+تحت كوبري السكة الحديد
+Keep all text crisp and readable, blur ONLY the couple. Entire design airy and quiet. No extra text, no watermark, flat card no mockup.

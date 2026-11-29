@@ -1,0 +1,21 @@
+Tool: built-in OpenAI ImageGen. No-photo drafts. Portrait 1024x1536. Landscape resized with sips to 1200x630. No site changes.
+
+Portrait prompt:
+Edit this wedding invitation to completely remove the couple image. NO PEOPLE, NO PORTRAITS, NO HUMAN SILHOUETTES, NO BLURRED SHAPES. Replace the entire former couple area with the same clean cream paper background. Redesign spacing so the card is balanced as a typography-only invitation, not an empty photo placeholder. PORTRAIT 2:3. Keep calm minimalist cream olive muted gold style, delicate tiny olive sprig upper right and lower left, light modern Arabic typography matching reference. Generous whitespace and safe margins. Center the complete text composition vertically within the page, names modestly largest, with spacious grouping of title/names, date/time, venue/address. Text is exactly:
+حفل الزفاف
+مجدي وهاجر
+الخميس ٣ ديسمبر ٢٠٢٦
+الساعة ٦ مساءً بتوقيت المنصورة
+قاعة الرحاب — طلخا
+تحت كوبري السكة الحديد
+All Arabic sharp, correctly shaped, same readable thin-to-medium weight font. Keep names smaller and airy as reference, not oversized bold calligraphy. No additional text or artwork except sparse corner olive sprigs. Final flat card.
+
+Landscape prompt:
+Make a landscape 40:21 version (target 1200x630) of this minimalist typography-only Arabic wedding card. NO PEOPLE, NO PHOTOS, NO SILHOUETTES, NO BLURRED SHAPES. Clean cream paper, muted olive and matte gold text, tiny delicate olive sprigs at top right and bottom left. Entire text layout horizontally AND vertically centered on the full canvas, well-balanced generous whitespace, no empty photo column. Same refined light modern Arabic font as reference, modest name size, airy typography, safe outer margins. Exact six lines:
+حفل الزفاف
+مجدي وهاجر
+الخميس ٣ ديسمبر ٢٠٢٦
+الساعة ٦ مساءً بتوقيت المنصورة
+قاعة الرحاب — طلخا
+تحت كوبري السكة الحديد
+Use compact but airy centered hierarchy adapted for wide canvas: small heading, medium names, small date/time and venue/address; maintain readability at 1200x630. Olive for title names date venue, muted gold for time/address. No extra words or ornament. Single finished landscape card.
