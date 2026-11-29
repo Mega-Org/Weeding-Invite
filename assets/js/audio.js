@@ -1,6 +1,6 @@
 /**
  * Background audio player.
- * Starts with the intro video and reveals its controls after the invitation opens.
+ * Starts five seconds after opening is requested; controls appear with the invitation.
  */
 (function () {
   const cfg = window.INVITE_CONFIG?.audio;
@@ -14,6 +14,9 @@
   let inviteOpened = false;
   let errorSkips = 0;
   let fadeRaf = 0;
+  let startTimer = 0;
+  let autoStartRequested = false;
+  let priming = false;
 
   let index = Math.max(
     0,
@@ -31,7 +34,7 @@
 
   function syncToggleUi() {
     if (!toggleBtn) return;
-    const playing = !audio.paused && !audio.ended;
+    const playing = !priming && !audio.paused && !audio.ended;
     toggleBtn.setAttribute('aria-pressed', String(playing));
     toggleBtn.classList.toggle('is-playing', playing);
     toggleBtn.classList.toggle('is-paused', !playing);
@@ -63,6 +66,10 @@
   }
 
   async function play() {
+    clearTimeout(startTimer);
+    startTimer = 0;
+    priming = false;
+    audio.muted = false;
     try {
       await audio.play();
       fadeIn();
@@ -74,6 +81,10 @@
   }
 
   function pause() {
+    clearTimeout(startTimer);
+    startTimer = 0;
+    priming = false;
+    if (fadeRaf) cancelAnimationFrame(fadeRaf);
     audio.pause();
     syncToggleUi();
   }
@@ -124,17 +135,37 @@
   audio.addEventListener('error', advanceOnError);
 
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden && !audio.paused) pause();
+    if (document.hidden) pause();
   });
 
-  window.addEventListener('invite:intro-started', play);
+  function scheduleStart() {
+    if (autoStartRequested) return;
+    autoStartRequested = true;
+    // Unlock the media element within the click, without audible playback.
+    priming = true;
+    audio.muted = true;
+    const unlock = audio.play();
+    unlock.then(() => {
+      if (!priming) return;
+      audio.pause();
+      audio.currentTime = 0;
+      priming = false;
+      syncToggleUi();
+    }).catch(() => { priming = false; syncToggleUi(); });
+    startTimer = window.setTimeout(() => {
+      startTimer = 0;
+      if (!document.hidden) play();
+    }, 5000);
+  }
+
+  window.addEventListener('invite:intro-started', scheduleStart);
   window.addEventListener('invite:intro-failed', pause);
 
   window.addEventListener('invite:opened', () => {
     inviteOpened = true;
     showPlayer();
-    if (audio.paused) play();
-    else syncToggleUi();
+    scheduleStart();
+    syncToggleUi();
   });
 
   window.InviteAudio = { play, toggle, next, pause };

@@ -12,12 +12,12 @@
 .intro.is-leaving { opacity:0; visibility:hidden; pointer-events:none; }
 .invite-entering .hero__content { animation:paper-reveal 1.5s cubic-bezier(.2,.65,.3,1) both; }
 @keyframes paper-reveal { from { opacity:0; transform:translateY(25px) scale(.97); } to { opacity:1; transform:none; } }
-@media (max-aspect-ratio: 3/4) { .intro__video { object-fit:contain; } .intro__heading { top:12%; } .intro__start { bottom:15%; } }
+@media (max-aspect-ratio: 3/4) { .intro__video { object-fit:cover; } .intro__heading { top:12%; } .intro__start { bottom:15%; } }
 @media (prefers-reduced-motion:reduce) { .intro { transition:none; } .invite-entering .hero__content { animation:none; } }
 
 /* The earlier moving envelope is portrait: keep its seal and edges intact. */
 .intro { background: radial-gradient(ellipse at center, #e3cdd0, #795c64); }
-.intro__video { object-fit:contain; }
+.intro__video { object-fit:cover; }
 .intro__heading { color:var(--cream); text-shadow:0 2px 14px rgba(40, 12, 22, .65); }
 .intro__heading .eyebrow { color:var(--cream); }
 .intro__start { color:var(--cream); text-shadow:0 2px 12px rgba(40, 12, 22, .75); }
@@ -31,9 +31,9 @@
 .intro__heading,.intro__start,.intro__skip,.intro__progress { z-index:1; }
 .intro.is-playing::after { opacity:0; }
 
-/* Coordinates share the video's contained 9:16 canvas, including letterboxing. */
+/* Coordinates share the video's cover-scaled 9:16 canvas, including letterboxing. */
 .intro__artwork {
-  position:absolute; width:min(100vw,56.25dvh); aspect-ratio:9/16;
+  position:absolute; width:max(100vw,56.25dvh); aspect-ratio:9/16;
   left:50%; top:50%; transform:translate(-50%,-50%);
   pointer-events:none; z-index:1; container-type:inline-size;
 }
@@ -73,8 +73,8 @@
 }
 /* Match the seal's horizontal center within the contained video, at every ratio. */
 .intro .intro__start {
-  inset:auto; left:calc(50% + min(8.9vw,5.00625dvh));
-  top:calc(50% + min(35.5556vw,20dvh));
+  inset:auto; left:calc(50% + max(8.9vw,5.00625dvh));
+  top:min(calc(50% + max(35.5556vw,20dvh)),calc(100dvh - 180px));
   margin:0; transform:translateX(-50%); max-width:76vw;
 }
 @media(prefers-reduced-motion:reduce) {
@@ -118,7 +118,7 @@
 
 /* The opening title shares the seal and start control's center line. */
 .intro__heading {
-  left:calc(50% + min(8.9vw,5.00625dvh)); right:auto;
+  left:calc(50% + max(8.9vw,5.00625dvh)); right:auto;
   width:min(76vw,32rem); transform:translateX(-50%);
 }
 
@@ -155,12 +155,12 @@
   }
 }
 
-/* Desktop film coordinates, kept on its own contained 16:9 canvas. */
-.intro.is-landscape .intro__artwork { width:min(100vw,177.777778dvh); aspect-ratio:16/9; }
+/* Desktop film coordinates, kept on its own cover-scaled 16:9 canvas. */
+.intro.is-landscape .intro__artwork { width:max(100vw,177.777778dvh); aspect-ratio:16/9; }
 .intro.is-landscape .intro__monogram { left:49.7%; top:50.8%; }
 .intro.is-landscape .intro__monogram-ink { width:3.4cqw; height:6.7cqw; }
-.intro.is-landscape .intro__heading { left:calc(50% - min(.3vw,.533333dvh)); top:calc(50% - min(19.6875vw,35dvh)); }
-.intro.is-landscape .intro__start { left:calc(50% - min(.3vw,.533333dvh)); top:calc(50% + min(15.75vw,28dvh)); }
+.intro.is-landscape .intro__heading { left:calc(50% - max(.3vw,.533333dvh)); top:max(5%,calc(50% - max(19.6875vw,35dvh))); }
+.intro.is-landscape .intro__start { left:calc(50% - max(.3vw,.533333dvh)); top:min(calc(50% + max(15.75vw,28dvh)),calc(100dvh - 160px)); }
 .intro.is-landscape .intro__letter { top:19%; left:31%; width:38%; transform:none; }
 .intro.is-landscape .intro__letter-label { font-size:1.5cqw; margin-bottom:1.2cqw; }
 .intro.is-landscape .intro__letter-names { font-size:5.5cqw; gap:.2cqw; }

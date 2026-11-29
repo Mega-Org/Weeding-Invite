@@ -54,7 +54,7 @@
       readingStarted = null;
     } else scheduleReading();
   });
-  const events = ['pointerdown', 'wheel', 'keydown', 'click'];
+  const events = ['keydown', 'click'];
 
   function removeTriggers() {
     events.forEach(event => document.removeEventListener(event, interact));
@@ -90,14 +90,14 @@
   }
   function interact(event) {
     if (event.target instanceof Element && event.target.closest('#intro-skip')) return;
-    if (event.type === 'keydown' && (event.key === 'Tab' || event.metaKey || event.ctrlKey || event.altKey || event.key === 'Shift')) return;
+    if (event.type === 'keydown' && (!['Enter', ' '].includes(event.key) || event.metaKey || event.ctrlKey || event.altKey)) return;
     if (event.type === 'keydown') event.preventDefault();
     if (state === 'error') { openInvite(); return; }
     if (state !== 'idle') return;
     state = 'playing';
     root.classList.add('is-playing');
     status.textContent = 'جارٍ فتح الدعوة';
-    // Muted inline playback also permits touch and scroll activation on phones.
+    // Muted inline playback starts from the same deliberate click as the music.
     video.muted = true;
     const videoPlayback = video.play();
     // Start the music within the same user gesture so mobile browsers allow it.
@@ -105,7 +105,7 @@
     videoPlayback.catch(recover);
     watchdog = setTimeout(recover, 20000);
   }
-  events.forEach(event => document.addEventListener(event, interact, event === 'wheel' ? { passive: true } : false));
+  events.forEach(event => document.addEventListener(event, interact));
   skip.addEventListener('click', openInvite);
   enter.addEventListener('click', openInvite);
   video.addEventListener('ended', showLetter);
