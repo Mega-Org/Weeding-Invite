@@ -13,6 +13,23 @@
   let readingTimer;
   let readingStarted;
   let readingRemaining = 5200;
+  // Pick the matching film while idle; freeze the choice during playback.
+  const desktopScreen = matchMedia('(min-width: 768px) and (min-aspect-ratio: 1/1)');
+  const source = video.querySelector('source');
+  function selectIntroFilm() {
+    if (state !== 'idle') return;
+    const desktop = desktopScreen.matches;
+    root.classList.toggle('is-landscape', desktop);
+    const src = desktop ? 'assets/video/envelope-rose-desktop.mp4' : 'assets/video/envelope-rose.mp4';
+    video.poster = desktop ? 'assets/video/poster-rose-desktop.jpg' : 'assets/video/poster-rose.jpg';
+    if (source.getAttribute('src') !== src) {
+      source.setAttribute('src', src);
+      video.load();
+    }
+  }
+  selectIntroFilm();
+  desktopScreen.addEventListener('change', selectIntroFilm);
+
   function scheduleReading() {
     if (document.hidden || state !== 'reading') return;
     readingStarted = performance.now();

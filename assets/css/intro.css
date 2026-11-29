@@ -154,3 +154,17 @@
     animation:none; background-image:none; -webkit-text-fill-color:currentColor;
   }
 }
+
+/* Desktop film coordinates, kept on its own contained 16:9 canvas. */
+.intro.is-landscape .intro__artwork { width:min(100vw,177.777778dvh); aspect-ratio:16/9; }
+.intro.is-landscape .intro__monogram { left:49.7%; top:50.8%; }
+.intro.is-landscape .intro__monogram-ink { width:3.4cqw; height:6.7cqw; }
+.intro.is-landscape .intro__heading { left:calc(50% - min(.3vw,.533333dvh)); top:calc(50% - min(19.6875vw,35dvh)); }
+.intro.is-landscape .intro__start { left:calc(50% - min(.3vw,.533333dvh)); top:calc(50% + min(15.75vw,28dvh)); }
+.intro.is-landscape .intro__letter { top:19%; left:31%; width:38%; transform:none; }
+.intro.is-landscape .intro__letter-label { font-size:1.5cqw; margin-bottom:1.2cqw; }
+.intro.is-landscape .intro__letter-names { font-size:5.5cqw; gap:.2cqw; }
+.intro.is-landscape .intro__letter-names small { font-size:2.4cqw; }
+.intro.is-landscape .intro__letter-rule { margin:1.5cqw auto; }
+.intro.is-landscape .intro__letter-message { font-size:2cqw; line-height:1.7; }
+.intro.is-landscape .intro__letter-date { font-size:1.35cqw; margin-top:1cqw; }
